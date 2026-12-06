@@ -8,7 +8,9 @@ Entry for the [One Line, One Excuse](https://make.fun/bounty/u-gendhis-one-line-
 
 `main.ts` writes a single funny sentence to `/output/entry.txt`, excusing a game studio for delaying its biggest game yet again. The line is fixed and deterministic, so every run produces the same text:
 
-> We found one bug. It is the final boss. It has unionised, and its first demand is that we delay the game.
+> We could ship it now, but then you'd all see we spent three years perfecting a door that doesn't open.
+
+102 characters: one concrete scene (three years perfecting a door) plus one twist (the door doesn't open). It turns the stock "more polish" excuse inside out.
 
 ## Run
 
